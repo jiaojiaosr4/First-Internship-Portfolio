@@ -21,3 +21,8 @@
 ## 反思
 
 做完之后意识到自己对"差异是否显著"说不清楚，只能靠肉眼判断——这也是我实习后想系统补统计学基础的起因。
+
+## 📂 文件
+
+- [revenue_comparison.sql](revenue_comparison.sql) — 引导页有/无两组用户的总收入与各广告位收入对比
+- [interstitial_distribution.sql](interstitial_distribution.sql) — 播放插屏展示次数的用户分布（验证人均差异是否来自少数极端用户）

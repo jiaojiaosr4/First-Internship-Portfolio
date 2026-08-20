@@ -21,3 +21,8 @@
 ## 关联
 
 同期还做了一些零散的取数分析，比如人均展示次数、插屏频率分布等，思路类似：先定口径再写 SQL，避免返工。
+
+## 📂 文件
+
+- [query.sql](query.sql) — 每个用户最后一次选择的语言（ROW_NUMBER 取最新）
+- [user_last_language.py](user_last_language.py) — 查询并导出 CSV 明细（脱敏版）

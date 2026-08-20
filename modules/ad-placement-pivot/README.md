@@ -17,3 +17,8 @@
 - 三维 GROUP BY + 透视聚合
 - Redash 参数化查询（`{{start_date}}`、版本下拉）
 - eCPM 计算口径（收益 / 展示 × 1000）
+
+## 📂 文件
+
+- [query.sql](query.sql) — 版本 × 广告位透视查询（展示数/收益/eCPM 三合一）
+- [avg_impressions_per_user.sql](avg_impressions_per_user.sql) — 各广告位人均展示次数

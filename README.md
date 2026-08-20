@@ -20,10 +20,10 @@
 
 | 维度 | 产出 |
 |------|------|
-| SQL数据分析 | 独立完成【XX】+个业务取数与分析需求，涵盖广告变现漏斗、渠道效果归因、用户行为分析、A/B测试对比等场景 |
-| 自动化脚本 | 编写【XX】个Python自动化脚本，包括日报自动生成+图表渲染+消息推送全链路，将日常重复性工作从手工【XX】分钟压缩到脚本【XX】秒执行 |
-| 可视化报表 | 搭建【XX】份数据看板（Redash/Matplotlib），包括广告日报仪表盘、渠道转化监控、失败原因分布等 |
-| 业务分析报告 | 输出【XX】份专项分析，其中广告加载失败根因分析直接推动了客户端SDK优化和设备屏蔽策略 |
+| SQL数据分析 | 独立完成 40+ 个业务取数与分析需求，涵盖广告变现漏斗、渠道效果归因、用户行为分析、A/B测试对比等场景 |
+| 自动化脚本 | 编写 5 个 Python 自动化脚本，包括日报自动生成+图表渲染+消息推送全链路，将日常重复性工作从手工约 30 分钟压缩到脚本约 30 秒执行 |
+| 可视化报表 | 搭建 10+ 份数据看板（Redash/Matplotlib），包括广告日报仪表盘、渠道转化监控、失败原因分布等 |
+| 业务分析报告 | 输出 3 份专项分析，其中广告加载失败根因分析直接推动了客户端SDK优化和设备屏蔽策略 |
 | 竞品调研 | 完成海外短剧App金币系统对比、变现模式分类两组调研，为产品变现策略提供外部参照 |
 
 ---
@@ -37,15 +37,17 @@
 ├── case-1-core-project.md         ← 深度案例①：广告加载失败根因分析
 ├── case-2-competitor-research.md  ← 深度案例②：海外短剧竞品调研
 ├── .gitignore                     ← 忽略敏感源文件（原始SQL/Python/数据表）
-└── modules/                       ← 各工作模块的简要说明（按模块分文件夹）
-    ├── ad-failure-analysis/       ← 广告加载失败根因分析
-    ├── ad-daily-report/           ← 广告日报自动化脚本
-    ├── ad-funnel/                 ← 广告漏斗可视化脚本
-    ├── ad-placement-pivot/        ← 广告位收益透视看板
-    ├── guide-ab-test/             ← 引导页A/B测试
-    ├── user-language/             ← 用户语言偏好分析
-    └── competitor-research/       ← 海外短剧竞品调研
+└── modules/                       ← 各工作模块：说明文档 + 脱敏代码
+    ├── ad-failure-analysis/       ← 广告加载失败根因分析（含 15 个查询完整 SQL）
+    ├── ad-daily-report/           ← 广告日报自动化脚本（Python 源码）
+    ├── ad-funnel/                 ← 广告漏斗可视化脚本（Python 源码）
+    ├── ad-placement-pivot/        ← 广告位收益透视看板（SQL）
+    ├── guide-ab-test/             ← 引导页A/B测试（SQL × 2）
+    ├── user-language/             ← 用户语言偏好分析（SQL + Python）
+    └── competitor-research/       ← 海外短剧竞品调研（调研报告 × 2）
 ```
+
+> 📎 **配套仓库**：[shortdrama-monetization-research](https://github.com/jiaojiaosr4/shortdrama-monetization-research) —— 本仓库的 modules/ 中的代码在该仓库有完整版本，另含竞品调研 Excel 模板生成脚本与可视化样图。
 
 - **work-review.md**：用STAR法则梳理了整个实习过程，区分了协助类和独立负责的工作，记录了遇到的典型难题和解决思路
 - **case-1-core-project.md**：拆解了一个我独立负责的广告加载失败根因分析项目，从业务背景到取数逻辑到落地过程到复盘反思
@@ -82,4 +84,4 @@
 
 ---
 
-*本仓库所有内容已做脱敏处理，实际业务数据以【XX】占位替代。*
+*本仓库所有内容已做脱敏处理，量化数据以约数呈现。*

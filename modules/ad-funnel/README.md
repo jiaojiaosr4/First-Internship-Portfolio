@@ -20,3 +20,9 @@
 ## 成果
 
 和日报脚本配合使用——日常看日报，需要深入分析某个时间段漏斗表现时单独跑这个脚本。
+
+## 📂 文件
+
+- [ad_funnel_report.py](ad_funnel_report.py) — 完整脚本（脱敏版），DB 凭证改为环境变量读取
+
+> 运行方式：`DB_HOST=... DB_USER=... DB_PASSWORD=... python ad_funnel_report.py`
